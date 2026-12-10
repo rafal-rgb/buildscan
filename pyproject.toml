@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buildscan"
+version = "0.1.0"
+description = "Construction Drawing Intelligence — extract data from PDF drawings locally"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Techbuild Construction Ltd", email = "rafal@techbuildltd.com"}]
+keywords = ["construction", "drawings", "OCR", "PDF", "extraction", "architecture"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+dependencies = [
+    "pymupdf>=1.24",
+    "opencv-python-headless>=4.8",
+    "easyocr>=1.7",
+    "Pillow>=10.0",
+    "openpyxl>=3.1",
+    "pdfplumber>=0.10",
+    "regex>=2023.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.30"]
+
+[project.scripts]
+buildscan = "buildscan.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["buildscan*"]
