@@ -1,0 +1,47 @@
+BuildScan — Construction Drawing Intelligence
+Copyright (c) 2026 Techbuild Construction Ltd
+All rights reserved.
+
+Company: Techbuild Construction Ltd
+Company Number: 07073898 (England & Wales)
+Address: 3 Hankins Lane, London NW7 3AA, United Kingdom
+Contact: rafal@techbuildltd.com
+Website: www.TechbuildLtd.com
+
+Author: Rafal Kozak
+GitHub: https://github.com/rafal-rgb/buildscan
+
+TRADEMARK NOTICE:
+"BuildScan" is a trademark of Techbuild Construction Ltd.
+Use of this name in derivative products requires written permission.
+
+DUAL LICENSING:
+This software is available under two licenses:
+
+1. OPEN SOURCE — GNU Affero General Public License v3.0 (AGPL-3.0)
+   Free for personal, educational and open-source use.
+   If you modify and distribute this software, or run it as a network
+   service, you MUST release your source code under the same license.
+   See LICENSE-AGPL for the full text.
+
+2. COMMERCIAL LICENSE
+   For use in proprietary/closed-source products, SaaS platforms,
+   or any context where AGPL compliance is not desired.
+   Contact: rafal@techbuildltd.com
+   See LICENSE-COMMERCIAL for terms.
+
+THIRD-PARTY LICENSES:
+This software uses the following open-source libraries:
+- PyMuPDF (AGPL-3.0) — PDF processing
+- OpenCV (Apache-2.0) — Image processing
+- EasyOCR (Apache-2.0) — Optical character recognition
+- Streamlit (Apache-2.0) — Web interface
+- Pillow (HPND) — Image manipulation
+- openpyxl (MIT) — Excel file handling
+- pdfplumber (MIT) — PDF text extraction
+
+DISCLAIMER:
+This software is provided for informational purposes only. It is NOT
+a substitute for professional quantity surveying, architectural review,
+or structural engineering assessment. All extracted data should be
+verified by qualified professionals before use in construction.

@@ -1,0 +1,34 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, but changing it is not allowed.
+
+                            PREAMBLE
+
+The GNU Affero General Public License is a free, copyleft license for
+software and other kinds of works, specifically designed to ensure
+cooperation with the community in the case of network server software.
+
+The full text of AGPL-3.0 is available at:
+https://www.gnu.org/licenses/agpl-3.0.en.html
+
+This is a summary of key terms:
+
+1. You may copy, distribute and modify the software provided that you
+   track changes/dates in source files.
+
+2. Any modifications to the source code must also be made available
+   under the AGPL-3.0.
+
+3. If you run a modified version on a server and let other users
+   communicate with it, you must make the source code available to them.
+
+4. You may NOT sublicense the software.
+
+5. You must include the original copyright notice and license in any
+   copy of the software/source.
+
+For the complete license text, see: https://www.gnu.org/licenses/agpl-3.0.txt

@@ -78,11 +78,20 @@ buildscan/
 
 ## License
 
-MIT — free for personal and commercial use.
+**Dual Licensed:**
+- 🟢 **Open Source** — AGPL-3.0 (free for personal/educational/open-source use)
+- 🔵 **Commercial** — Proprietary license for SaaS, OEM, closed-source (contact rafal@techbuildltd.com)
+
+"BuildScan" is a trademark of Techbuild Construction Ltd (UK Company No. 07073898).
+
+See [LICENSE](LICENSE), [LICENSE-AGPL](LICENSE-AGPL), [LICENSE-COMMERCIAL](LICENSE-COMMERCIAL) and [NOTICE](NOTICE).
 
 ## Author
 
-Built by Techbuild Construction Ltd (London, UK) with Hermes AI.
+**Rafal Kozak** — Techbuild Construction Ltd, London, UK
+- 🌐 www.TechbuildLtd.com
+- 📧 rafal@techbuildltd.com
+- 🐙 github.com/rafal-rgb
 
 ---
 
